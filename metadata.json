@@ -1,0 +1,6 @@
+{
+  "name": "Sổ tay Thần kinh Dr.Nodu",
+  "description": "Sổ tay Thần kinh Dr.Nodu - Ứng dụng tra cứu và quản lý tài liệu y khoa cá nhân đa tầng (Kỹ năng lâm sàng, Triệu chứng, Giải phẫu, Sinh lý, Bệnh học, Điều trị, Dược lý), hỗ trợ nhập tài liệu Word (Office), đồng bộ hóa đám mây tức thì 2 chiều giữa iPhone và máy tính.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

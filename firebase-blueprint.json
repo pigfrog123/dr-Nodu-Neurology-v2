@@ -1,0 +1,217 @@
+{
+  "entities": {
+    "User": {
+      "path": "users/{userId}",
+      "fields": {
+        "email": {
+          "type": "string"
+        },
+        "displayName": {
+          "type": "string"
+        },
+        "photoURL": {
+          "type": "string"
+        },
+        "lastSyncedAt": {
+          "type": "number"
+        },
+        "createdAt": {
+          "type": "number"
+        },
+        "updatedAt": {
+          "type": "any"
+        }
+      }
+    },
+    "MedicalFolder": {
+      "path": "users/{userId}/folders/{folderId}",
+      "fields": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "parentId": {
+          "type": "string"
+        },
+        "iconName": {
+          "type": "string"
+        },
+        "color": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "ownerId": {
+          "type": "string"
+        },
+        "createdAt": {
+          "type": "number"
+        },
+        "updatedAt": {
+          "type": "number"
+        }
+      }
+    },
+    "MedicalDocument": {
+      "path": "users/{userId}/documents/{documentId}",
+      "fields": {
+        "id": {
+          "type": "string"
+        },
+        "folderId": {
+          "type": "string"
+        },
+        "parentFolderId": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "content": {
+          "type": "string"
+        },
+        "htmlContent": {
+          "type": "string"
+        },
+        "docxBase64": {
+          "type": "string"
+        },
+        "tags": {
+          "type": "array"
+        },
+        "icd10": {
+          "type": "string"
+        },
+        "isFavorite": {
+          "type": "boolean"
+        },
+        "isPinned": {
+          "type": "boolean"
+        },
+        "sourceFile": {
+          "type": "string"
+        },
+        "fileName": {
+          "type": "string"
+        },
+        "fileType": {
+          "type": "string"
+        },
+        "size": {
+          "type": "number"
+        },
+        "hasDocxFile": {
+          "type": "boolean"
+        },
+        "ownerId": {
+          "type": "string"
+        },
+        "clinicalPearls": {
+          "type": "array"
+        },
+        "createdAt": {
+          "type": "number"
+        },
+        "updatedAt": {
+          "type": "number"
+        },
+        "readTimeMinutes": {
+          "type": "number"
+        }
+      }
+    },
+    "Flashcard": {
+      "path": "users/{userId}/flashcards/{flashcardId}",
+      "fields": {
+        "id": {
+          "type": "string"
+        },
+        "documentId": {
+          "type": "string"
+        },
+        "question": {
+          "type": "string"
+        },
+        "answer": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "difficulty": {
+          "type": "string"
+        },
+        "ownerId": {
+          "type": "string"
+        },
+        "repetitions": {
+          "type": "number"
+        },
+        "lastReviewed": {
+          "type": "number"
+        },
+        "nextReviewDate": {
+          "type": "number"
+        },
+        "createdAt": {
+          "type": "number"
+        },
+        "updatedAt": {
+          "type": "number"
+        }
+      }
+    },
+    "DocxMeta": {
+      "path": "users/{userId}/docx_files/{docId}",
+      "fields": {
+        "docId": {
+          "type": "string"
+        },
+        "fileName": {
+          "type": "string"
+        },
+        "totalChunks": {
+          "type": "number"
+        },
+        "totalBytes": {
+          "type": "number"
+        },
+        "updatedAt": {
+          "type": "number"
+        },
+        "mimeType": {
+          "type": "string"
+        },
+        "formatVersion": {
+          "type": "number"
+        },
+        "status": {
+          "type": "string"
+        }
+      }
+    },
+    "DocxChunk": {
+      "path": "users/{userId}/docx_files/{docId}/chunks/{chunkId}",
+      "fields": {
+        "chunkIndex": {
+          "type": "number"
+        },
+        "data": {
+          "type": "string"
+        },
+        "bytes": {
+          "type": "any"
+        }
+      }
+    }
+  }
+}
